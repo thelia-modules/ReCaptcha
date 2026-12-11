@@ -3,28 +3,4 @@
 <config xmlns="http://thelia.net/schema/dic/config"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
         xsi:schemaLocation="http://thelia.net/schema/dic/config http://thelia.net/schema/dic/config/thelia-1.0.xsd">
-
-    <loops>
-        <!-- sample definition
-        <loop name="MySuperLoop" class="ReCaptcha\Loop\MySuperLoop" />
-        -->
-    </loops>
-
-    <commands>
-        <!--
-        <command class="ReCaptcha\Command\MySuperCommand" />
-        -->
-    </commands>
-
-    <!--
-    <exports>
-
-    </exports>
-    -->
-
-    <!--
-    <imports>
-
-    </imports>
-    -->
 </config>
